@@ -1,0 +1,24 @@
+## Interface: 16001
+## Title: GearCopy
+## Notes: Copy your full WoW Forever character (gear, skill trees, Legacy trees, quests, professions, reps) in an AI-ready format.
+## Notes-esES: Copia tu personaje completo de WoW Forever (equipo, talentos, arboles Legacy, misiones, profesiones y reputaciones) listo para IA.
+## Author: GearCopy
+## Version: @project-version@
+## X-Curse-Project-ID: 1916124
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+## SavedVariables: GearCopyDB
+## AddonCompartmentFunc: GearCopy_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: GearCopy_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: GearCopy_OnAddonCompartmentLeave
+
+Locales\Base.lua
+Locales\esES.lua
+Core.lua
+GearCollector.lua
+TalentCollector.lua
+QuestCollector.lua
+ProgressionCollector.lua
+Formatters.lua
+CopyFrame.lua
+MinimapButton.lua
+Options.lua

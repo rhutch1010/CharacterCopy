@@ -1,0 +1,14 @@
+package-as: GearCopy
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - .gitignore
+  - .pkgmeta
+  - README.md
+  - CHANGELOG.md
+  - assets
+  - docs
+  - dist
